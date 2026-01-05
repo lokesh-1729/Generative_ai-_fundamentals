@@ -1,0 +1,3 @@
+from test import candidate_list,account_manager_list
+print(candidate_list)
+print(account_manager_list)
